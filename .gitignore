@@ -389,3 +389,6 @@ server*.log
 
 # env
 .envrc
+
+# Claude Code project instructions (local-only)
+CLAUDE.md
